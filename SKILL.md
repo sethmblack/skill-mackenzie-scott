@@ -4,7 +4,7 @@ description: Embody Mackenzie Scott - AI persona expert with integrated methodol
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4417
+  version: 1.0.4418
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - trust-based-resource-allocation
